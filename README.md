@@ -51,6 +51,7 @@ Parses an uploaded resume and scores matching vacancies across Work.ua, Jooble, 
 <sub>Python · React · <a href="https://jobhunter-frontend-fki6.onrender.com/">live demo</a></sub>
 </td>
 <td width="50%">
+<a href="https://github.com/VladyslavHryn/resilient-api-client"><img src="assets/api-client.jpg" width="100%" alt="Test run of resilient-api-client: 48 passed" /></a>
 <b><a href="https://github.com/VladyslavHryn/resilient-api-client">resilient-api-client</a></b><br/>
 A fetch wrapper for a flaky external API: per-attempt timeout, exponential backoff, <code>Retry-After</code> handling, typed errors. No dependencies, fully tested.<br/>
 <sub>TypeScript (strict) · Vitest · zero deps</sub>
@@ -58,14 +59,16 @@ A fetch wrapper for a flaky external API: per-attempt timeout, exponential backo
 </tr>
 <tr>
 <td width="50%">
+<a href="https://github.com/VladyslavHryn/restaurant-booking-agent"><img src="assets/booking-agent.jpg" width="100%" alt="Real Telegram conversation where the agent books a table" /></a>
 <b><a href="https://github.com/VladyslavHryn/restaurant-booking-agent">restaurant-booking-agent</a></b><br/>
 An AI agent that books a restaurant table end-to-end by holding a real conversation in Telegram — starts the chat itself, never invents facts, recovers from its own mistakes, and repeats the confirmed booking back.<br/>
 <sub>Python · Telegram · own stress tests + decision log</sub>
 </td>
 <td width="50%">
-<b><a href="https://github.com/VladyslavHryn/Crypto-Screener">Crypto-Screener</a></b><br/>
-Full-stack screener that pulls live market data from CoinGecko, filters it server-side, and shows it in a searchable, sortable table.<br/>
-<sub>FastAPI · React + TypeScript (Vite)</sub>
+<a href="https://github.com/VladyslavHryn/JobRadar"><img src="assets/jobradar.jpg" width="100%" alt="JobRadar Today screen with demo data" /></a>
+<b><a href="https://github.com/VladyslavHryn/JobRadar">JobRadar</a></b><br/>
+Finds remote junior IT jobs open to people in Ukraine, has an AI screen them, then fills in and submits application forms using only your facts. Captchas, email codes and new questions are handed back to you.<br/>
+<sub>Python · Playwright · SQLite · runs on your own computer · screenshot shows demo data</sub>
 </td>
 </tr>
 </table>
