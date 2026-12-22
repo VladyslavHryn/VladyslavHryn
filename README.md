@@ -13,7 +13,7 @@ Software Engineering student at **Kyiv School of Economics** · building backend
 I'm a Software Engineering student focused mostly on backend and tooling: TypeScript/Node, Python and C#/.NET, with a C/C++ background from university coursework. Lately I've been building resilient API clients, an AI booking agent on Telegram, and a field-service SaaS product.
 
 - 💼 Working as a **Web Developer at Luxeo**
-- 🔭 Currently working on **[FieldFlow](https://tryfieldflow.tech/)** — a field-service management product, deployed and in use
+- 🔭 Built **FieldFlow**, a field-service management product (paused, currently offline)
 - 🧪 Recently shipped **[resilient-api-client](https://github.com/VladyslavHryn/resilient-api-client)** — a fetch wrapper with timeouts, backoff and typed errors
 - 🤖 Built an **[AI booking agent](https://github.com/VladyslavHryn/restaurant-booking-agent)** that runs a real conversation over Telegram
 - 🎓 Studying Software Engineering at KSE
@@ -31,10 +31,10 @@ I'm a Software Engineering student focused mostly on backend and tooling: TypeSc
 <table>
 <tr>
 <td width="50%">
-<a href="https://tryfieldflow.tech/"><img src="assets/fieldflow.jpg" width="100%" /></a>
-<b><a href="https://tryfieldflow.tech/">FieldFlow</a></b><br/>
+<img src="assets/fieldflow.jpg" width="100%" alt="FieldFlow landing page, captured while it was online" />
+<b>FieldFlow</b><br/>
 Dispatch/CRM for field-service crews (HVAC, solar, generators): a job becomes a work order, the technician gets the route in Telegram, and the client gets a PDF report with photos on completion.<br/>
-<sub>FastAPI · React · aiogram · deployed, in real use</sub>
+<sub>FastAPI · React · aiogram · paused, currently offline</sub>
 </td>
 <td width="50%">
 <a href="https://trailback.hrynvladyslav07.workers.dev/"><img src="assets/trailback.jpg" width="100%" /></a>
